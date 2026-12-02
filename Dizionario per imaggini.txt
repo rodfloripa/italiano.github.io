@@ -395,7 +395,7 @@ o espelho                                    - lo specchio
 o esmalte para unhas                         - lo smalto per le unghie                                                  
 lixa de unha                                 - la lima per le unghie                                                    
 o perfume                                    - il profumo                                                        
-o rímel                                      - il mascara                                                        
+o rímel                                      - il mascara(tonica in 'ca')                                                        
 o batom                                      - il rossetto                                                       
 a sombra                                     - l'ombretto                                                        
 o cortador de unhas                          - il tagliaunghie                                                   
