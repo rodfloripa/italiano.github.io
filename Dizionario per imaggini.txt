@@ -527,7 +527,12 @@ o painel elétrico                            - il quadro elettrico
 Grupo 20
 a moldura                                    - la cornice                                                        
 o quadro                                     - il quadro                                                         
-a lareira                                    - il caminetto                                                      
+a lareira                                    - il caminetto/camino  
+
+tubo da chaminé                              - la canna fumaria
+
+chaminé                                      - il comignolo 
+
 o fogo                                       - il fuoco                                                          
 a poltrona                                   - la poltrona                                                       
 o controle remoto                            - il telecomando                                                    
@@ -555,7 +560,7 @@ o lustre                                     - il lampadario
 a garrafa                                    - la caraffa                                                        
 o copo                                       - il bicchiere                                                      
 a mesa                                       - il tavolo                                                         
-o colher                                     - il cucchiaio                                                      
+a colher                                     - il cucchiaio                                                      
 o garfo                                      - la forchetta                                                      
 o prato                                      - il piatto                                                         
 o guardanapo                                 - il tovagliolo                                                     
