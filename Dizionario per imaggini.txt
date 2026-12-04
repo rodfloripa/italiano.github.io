@@ -1921,7 +1921,10 @@ o trenó puxado por cães                     - la slitta con cani
 o bonde                                     - il tram                                                           
 o trem                                      - il treno                                                          
 o ônibus espacial                           - la navetta spaziale                                               
-navio                                       - la nave                                                           
+navio                                       - la nave  
+
+submarino                                   - il sottomarino
+
 a lancha                                    - il motoscafo                                                      
 petroleiro                                  - la petroliera                                                     
 o barco à vela                              - la barca a vela                                                   
