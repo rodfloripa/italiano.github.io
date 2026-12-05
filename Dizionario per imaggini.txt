@@ -1813,7 +1813,10 @@ o advogado de defesa                        - l'avvocato difensore
 impressões digitais                         - le impronte digitali                                              
 Grupo 54
 a faixa de pedestres                        - l'attraversamento pedonale                                        
-a calçada                                   - il marciapiede                                                    
+a calçada                                   - il marciapiede                        
+
+o meio-fio                                   - il ciglio
+
 a cabine telefônica                         - la cabina telefonica                                              
 o correio                                   - l'ufficio postale                                                 
 o guarda de trânsito                        - il vigile                                                         
